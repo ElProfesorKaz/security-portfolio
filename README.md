@@ -1,12 +1,7 @@
 # Security Portfolio — Adrián Torrellas
 
-<<<<<<< HEAD
-Administrador de sistemas / IT en un centro educativo, en transición hacia seguridad ofensiva (Red Team). Este repositorio recoge auditorías y writeups técnicos realizados en entornos de laboratorio controlados (UOC y máquinas propias), documentando tanto el proceso de intrusión (Red Team) como el de defensa y hardening (Blue Team) sobre los mismos entornos.
-=======
 
 Este repositorio recoge auditorías y writeups técnicos realizados en entornos de laboratorio controlados (UOC y máquinas propias), documentando el proceso completo de intrusión: reconocimiento, explotación, post-explotación y pivoting.
-
->>>>>>> f59333e1d12ecf82b4c93dbcb0b663572cb2b344
 
 Para contenido introductorio y divulgativo, ver el blog: [La Cara Oculta del Hacker](https://elprofesorkaz.github.io/lacaraocultadelhacker.github.io/).
 
