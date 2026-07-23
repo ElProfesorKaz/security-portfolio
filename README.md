@@ -1,10 +1,6 @@
 # Security Portfolio — Adrián Torrellas
 
-
- Este repositorio recoge auditorías y writeups técnicos realizados en entornos de laboratorio controlados (UOC y máquinas propias), documentando tanto el proceso de intrusión (Red Team) como el de defensa y hardening (Blue Team) sobre los mismos entornos.
-
-Este repositorio recoge auditorías y writeups técnicos realizados en entornos de laboratorio controlados (UOC y máquinas propias), documentando el proceso completo de intrusión: reconocimiento, explotación, post-explotación y pivoting.
-
+Administrador de sistemas / IT en un centro educativo, en transición hacia seguridad ofensiva (Red Team). Este repositorio recoge auditorías y writeups técnicos realizados en entornos de laboratorio controlados (UOC y máquinas propias), documentando tanto el proceso de intrusión (Red Team) como el de defensa y hardening (Blue Team) sobre los mismos entornos.
 
 Para contenido introductorio y divulgativo, ver el blog: [La Cara Oculta del Hacker](https://elprofesorkaz.github.io/lacaraocultadelhacker.github.io/).
 
@@ -30,6 +26,8 @@ Mismo entorno, ahora securizado: auditoría con Lynis, hardening SSH (claves pú
 |---|---|---|---|
 | 01 | [Hospital Esperanza Libre — Ataque](casos/01-hospital-esperanza-libre/) | 🔴 Red Team | LFI, sudoers misconfig, pivoting, MySQL/SMB |
 | 02 | [Hospital Esperanza Libre — Defensa](casos/02-hospital-esperanza-libre-blue-team/) | 🔵 Blue Team | Lynis, SSH hardening, fail2ban, nftables, Suricata, CVE management |
+| 03 | [Auditoría de Hardening Linux + Windows Server](casos/03-hardening-ids-vulnerabilidades/) | 🔵 Blue Team | Snort, Nessus, Lynis, SSH hardening, Pass-the-Hash, LAPS |
+| 04 | [Windows: Explotación, Bypass UAC y Evasión AMSI](casos/04-windows-explotacion-uac-amsi/) | 🔴 Red Team | Buffer overflow, Meterpreter, UAC bypass fileless, AMSI evasion |
 
 *(se irán añadiendo más casos)*
 
@@ -37,11 +35,11 @@ Mismo entorno, ahora securizado: auditoría con Lynis, hardening SSH (claves pú
 
 ## 🛠️ Stack técnico
 
-**Reconocimiento:** nmap, dnsenum, dirb, gobuster, ffuf
-**Explotación:** Metasploit, Hydra, mysqlbrute, LFI/RFI manual
+**Reconocimiento:** nmap, dnsenum, dirb, gobuster, ffuf, searchsploit
+**Explotación:** Metasploit, Hydra, mysqlbrute, LFI/RFI manual, buffer overflow
 **Post-explotación:** John the Ripper, escalada de privilegios Linux/Windows, bypass de UAC/AMSI
 **Movimiento lateral:** SSH tunneling, proxychains, SMB/SMBclient
-**Defensa / Hardening:** Lynis, fail2ban, nftables/iptables-nft, mod_evasive, Suricata (IDS), systemd-analyze
+**Defensa / Hardening:** Lynis, Snort, Nessus, fail2ban, nftables/iptables-nft, mod_evasive, Suricata, systemd-analyze
 **Análisis:** tcpdump, Wireshark, journalctl, inotify
 **Entornos:** Kali Linux, laboratorios aislados (VirtualBox, Docker, Red NAT)
 
